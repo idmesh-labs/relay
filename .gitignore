@@ -1,0 +1,8 @@
+/relayd
+/relayd.exe
+*.exe
+/data/
+*.db
+*.db-wal
+*.db-shm
+*.local.toml

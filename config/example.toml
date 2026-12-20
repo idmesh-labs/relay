@@ -1,0 +1,24 @@
+# idmesh relay configuration (v1)
+#
+# Environment overrides: IDMESH_NODE_ID, IDMESH_LISTEN, IDMESH_DATA_DIR,
+# IDMESH_DB_PATH, IDMESH_ADMIN_TOKEN.
+
+node_id = "idm:relay"
+node_name = "idmesh relay"
+
+# Bind address (IP:port).
+listen = "127.0.0.1:8090"
+
+data_dir = "./data"
+# db_path = "./data/relay.db"   # derived from data_dir when empty
+
+# Bootstrap credential for POST /admin/v1/tokens (X-Admin-Token header).
+# Prefer IDMESH_ADMIN_TOKEN over writing it here.
+admin_token = "change-me"
+
+# How long an envelope may wait for its recipient.
+message_ttl_seconds = 604800
+
+# Maximum envelope size (the envelope is opaque; authorities sign and may
+# encrypt it, so the relay never parses it).
+message_max_bytes = 262144
