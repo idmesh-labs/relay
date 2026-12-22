@@ -3,13 +3,16 @@
 An optional store-and-forward relay for NATed idmesh peers. It moves opaque
 envelopes between authorities that can only connect outbound.
 
-## Start here
-
-- [README](../README.md) - API table, tokens, run, Docker, tests
-- [Configuration](../config/example.toml)
-- [`relay/relay.v`](../relay/relay.v) - token auth, enqueue, inbox, ack
-- [`relay/store.v`](../relay/store.v) - SQLite queue
-- [`relay/http.v`](../relay/http.v) - veb endpoints
+- [API reference](api.md) - endpoints, token scopes, examples
+- [Repository README](https://github.com/idmesh-labs/relay/blob/main/README.md) -
+  run, Docker, tests
+- [Configuration](https://github.com/idmesh-labs/relay/blob/main/config/example.toml)
+- [`relay/relay.v`](https://github.com/idmesh-labs/relay/blob/main/relay/relay.v) -
+  token auth, enqueue, inbox, ack
+- [`relay/store.v`](https://github.com/idmesh-labs/relay/blob/main/relay/store.v) -
+  SQLite queue
+- [`relay/http.v`](https://github.com/idmesh-labs/relay/blob/main/relay/http.v) -
+  veb endpoints
 
 ## Security posture
 
@@ -27,5 +30,5 @@ running daemon.
 
 ## Family
 
-Authority: [authority](https://github.com/idmesh-labs/authority) ·
-Docs: [idmesh](https://github.com/idmesh-labs/idmesh).
+Authority: [authority](https://idmesh-labs.github.io/authority/) ·
+Docs: [idmesh](https://idmesh-labs.github.io/idmesh/).
